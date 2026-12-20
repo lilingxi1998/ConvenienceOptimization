@@ -1,0 +1,10 @@
+{
+    "name": "ConvenienceOptimization",
+    "version_number": "1.0.0",
+    "description": "便利性优化：调整随身物品堆叠，在矿机面板选择全星球矿物、原油或海洋液体，支持手动和蓝图无需地基建造。",
+    "website_url": "https://github.com/lilingxi1998/ConvenienceOptimization",
+    "dependencies": [
+        "xiaoye97-BepInEx-5.4.17",
+        "soarqin-UXAssist-1.6.5"
+    ]
+}

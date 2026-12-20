@@ -1,0 +1,58 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>ConvenienceOptimization</AssemblyName>
+    <RootNamespace>ConvenienceOptimization</RootNamespace>
+    <Version>1.0.0</Version>
+    <Authors>lilingxi1998</Authors>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <RestoreIgnoreFailedSources>true</RestoreIgnoreFailedSources>
+
+    <GameDir Condition="'$(GameDir)' == ''">E:\GAME\Steam\steamapps\common\Dyson Sphere Program</GameDir>
+    <PublicizedAssembly Condition="'$(PublicizedAssembly)' == ''">$(MSBuildProjectDirectory)\lib\Assembly-CSharp-publicized.dll</PublicizedAssembly>
+    <PublicizedAssembly Condition="!Exists('$(PublicizedAssembly)') And Exists('$(MSBuildProjectDirectory)\..\..\..\下载\mod原始文件\原mod\liantian-HardFogLite-0.0.24.1\自编\DLL\Assembly-CSharp-publicized.dll')">$(MSBuildProjectDirectory)\..\..\..\下载\mod原始文件\原mod\liantian-HardFogLite-0.0.24.1\自编\DLL\Assembly-CSharp-publicized.dll</PublicizedAssembly>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp-publicized">
+      <HintPath>$(PublicizedAssembly)</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="BepInEx">
+      <HintPath>$(GameDir)\BepInEx\core\BepInEx.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(GameDir)\BepInEx\core\0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine">
+      <HintPath>$(GameDir)\DSPGAME_Data\Managed\UnityEngine.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(GameDir)\DSPGAME_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>$(GameDir)\DSPGAME_Data\Managed\UnityEngine.UI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>$(GameDir)\DSPGAME_Data\Managed\UnityEngine.UIModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <HintPath>$(GameDir)\DSPGAME_Data\Managed\UnityEngine.TextRenderingModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UXAssist">
+      <HintPath>$(GameDir)\BepInEx\plugins\UXAssist\UXAssist.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>
